@@ -2934,14 +2934,14 @@ void SexyAppBase::Start()
 
 	Sexy::PrintF("Seconds       = %g\r\n", (SDL_GetTicks() - aStartTime) / 1000.0);
 	//Sexy::PrintF("Count         = %d\r\n", aCount);
-	Sexy::PrintF("Sleep Count   = %d\r\n", mSleepCount);
-	Sexy::PrintF("Update Count  = %d\r\n", mUpdateCount);
-	Sexy::PrintF("Draw Count    = %d\r\n", mDrawCount);
-	Sexy::PrintF("Draw Time     = %d\r\n", mDrawTime);
-	Sexy::PrintF("Screen Blt    = %d\r\n", mScreenBltTime);
+	Sexy::PrintF("Sleep Count   = %u\r\n", mSleepCount);
+	Sexy::PrintF("Update Count  = %u\r\n", mUpdateCount);
+	Sexy::PrintF("Draw Count    = %u\r\n", mDrawCount);
+	Sexy::PrintF("Draw Time     = %llu\r\n", mDrawTime);
+	Sexy::PrintF("Screen Blt    = %llu\r\n", mScreenBltTime);
 	if (mDrawTime+mScreenBltTime > 0)
 	{
-		Sexy::PrintF("Avg FPS       = %d\r\n", (mDrawCount*1000)/(mDrawTime+mScreenBltTime));
+		Sexy::PrintF("Avg FPS       = %llu\r\n", mDrawCount * 1000ULL / (mDrawTime+mScreenBltTime));
 	}
 
 	//timeEndPeriod(1);	

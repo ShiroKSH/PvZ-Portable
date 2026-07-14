@@ -239,9 +239,9 @@ public:
 	time_t					mLastTime;
 	uint32_t				mLastUserInputTick;
 
-	int						mSleepCount;
-	int						mDrawCount;
-	int						mUpdateCount;
+	uint					mSleepCount;
+	uint					mDrawCount;
+	uint					mUpdateCount;
 	int						mUpdateAppState;
 	int						mUpdateAppDepth;
 	double					mUpdateMultiplier;		
@@ -267,7 +267,7 @@ public:
 	bool					mPhysMinimized;
 	bool					mIsDisabled;
 	bool					mHasFocus;
-	int						mDrawTime;
+	unsigned long long		mDrawTime;
 	uint32_t				mFPSStartTick;
 	int						mFPSFlipCount;
 	int						mFPSDirtyCount;
@@ -275,7 +275,7 @@ public:
 	int						mFPSCount;
 	bool					mShowFPS;
 	int						mShowFPSMode;
-	int						mScreenBltTime;
+	unsigned long long		mScreenBltTime;
 	bool					mAutoStartLoadingThread;
 	bool					mLoadingThreadStarted;
 	bool					mLoadingThreadCompleted;
@@ -304,7 +304,7 @@ public:
 	int						mDemoLength;
 	int						mLastDemoMouseX;
 	int						mLastDemoMouseY;
-	int						mLastDemoUpdateCnt;
+	uint					mLastDemoUpdateCnt;
 	bool					mDemoNeedsCommand;
 	bool					mDemoIsShortCmd;
 	int						mDemoCmdNum;

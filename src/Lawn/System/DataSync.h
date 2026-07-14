@@ -89,7 +89,7 @@ public:
 	inline void				SetUInt16(uint32_t, uint32_t) { /* 未找到 */ }
 	inline void				SetUInt8(uint32_t, uint32_t) { /* 未找到 */ }
 	inline void*			GetDataPtr() { return mData; }
-	inline int				GetDataLen() { return mDataLen; }
+	inline uint32_t			GetDataLen() { return mDataLen; }
 };
 
 typedef std::map<void*, int> PointerToIntMap;

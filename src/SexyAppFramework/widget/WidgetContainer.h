@@ -49,7 +49,7 @@ public:
 	bool					mUpdateIteratorModified;
 	WidgetList::iterator	mUpdateIterator;
 	ulong					mLastWMUpdateCount;
-	int						mUpdateCnt;
+	uint					mUpdateCnt;
 	bool					mDirty;
 	int						mX;
 	int						mY;

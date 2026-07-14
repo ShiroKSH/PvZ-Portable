@@ -91,7 +91,7 @@ public:
 	int						mLastMouseY;
 	int						mDownButtons;
 	int						mActualDownButtons;
-	int						mLastInputUpdateCnt;
+	uint					mLastInputUpdateCnt;
 	
 	bool					mKeyDown[0xFF];
 	int						mLastDownButtonId;	
